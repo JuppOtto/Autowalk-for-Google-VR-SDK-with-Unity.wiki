@@ -11,7 +11,7 @@ in the Unity Inspector.
 How to get started with this script?: 
 
 1. Haven't the Google VR SDK yet, follow this guide https://developers.google.com/vr/unity/get-started
-1. Import the example package from step 0 (GoogleVRForUnity.unitypackage).
+1. Import the example package, downloaded in step 1 (GoogleVRForUnity.unitypackage).
 1. Load the GVRDemo scene.
 1. Attach a Rigidbody to the "Player" GameObject.
 1. Freeze X, Y and Z Rotation of the Rgidbody in the inspector. 
