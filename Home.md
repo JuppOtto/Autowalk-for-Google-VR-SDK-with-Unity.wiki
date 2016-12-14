@@ -1,4 +1,4 @@
-Welcome to the Autowalk-for-Google-VR-SDK-with-Unity wiki!
+**Welcome to the Autowalk-for-Google-VR-SDK-with-Unity wiki!**
 
 This script moves your player automatically in the direction he is looking at. You can 
 activate the autowalk function by pull the cardboard trigger, by define a threshold angle 
