@@ -7,15 +7,17 @@ The threshold is an value in degree between 0° and 90°. So for example the thr
 30°, the player will move when he is looking 31° down to the bottom and he will not move 
 when the player is looking 29° down to the bottom. This script can easally be configured
 in the Unity Inspector. 
+
 How to get started with this script?: 
-# haven't the Google VR SDK yet, follow this guide https://developers.google.com/vr/unity/get-started
-# Import the exampple package from step 0 (GoogleVRForUnity.unitypackage).
-# Load the GVRDemo scene.
-# Attach a Rigidbody to the "Player" GameObject.
-# Freeze X, Y and Z Rotation of the Rgidbody in the inspector. 
-# Attach a Capsule Collider to the "Player" GameObject.
-# Attach the Autowalk script to the "Player" GameObject.
-# Configure the Script in the insector for example: 
+
+1. Haven't the Google VR SDK yet, follow this guide https://developers.google.com/vr/unity/get-started
+1. Import the exampple package from step 0 (GoogleVRForUnity.unitypackage).
+1. Load the GVRDemo scene.
+1. Attach a Rigidbody to the "Player" GameObject.
+1. Freeze X, Y and Z Rotation of the Rgidbody in the inspector. 
+1. Attach a Capsule Collider to the "Player" GameObject.
+1. Attach the Autowalk script to the "Player" GameObject.
+1. Configure the Script in the insector for example: 
    - walk when triggered   = true 
    - speed                 = 3  
 # Make sure your ground have a collider on it. (Otherwise you will fall through it)
