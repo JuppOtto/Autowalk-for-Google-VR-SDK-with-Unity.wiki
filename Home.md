@@ -8,18 +8,18 @@ The threshold is an value in degree between 0° and 90°. So for example the thr
 when the player is looking 29° down to the bottom. This script can easally be configured
 in the Unity Inspector. 
 How to get started with this script?: 
-0. haven't the Google VR SDK yet, follow this guide https://developers.google.com/vr/unity/get-started
-1. Import the exampple package from step 0 (GoogleVRForUnity.unitypackage).
-2. Load the GVRDemo scene.
-3. Attach a Rigidbody to the "Player" GameObject.
-4. Freeze X, Y and Z Rotation of the Rgidbody in the inspector. 
-5. Attach a Capsule Collider to the "Player" GameObject.
-6. Attach the Autowalk script to the "Player" GameObject.
-7. Configure the Script in the insector for example: 
+# haven't the Google VR SDK yet, follow this guide https://developers.google.com/vr/unity/get-started
+# Import the exampple package from step 0 (GoogleVRForUnity.unitypackage).
+# Load the GVRDemo scene.
+# Attach a Rigidbody to the "Player" GameObject.
+# Freeze X, Y and Z Rotation of the Rgidbody in the inspector. 
+# Attach a Capsule Collider to the "Player" GameObject.
+# Attach the Autowalk script to the "Player" GameObject.
+# Configure the Script in the insector for example: 
    - walk when triggered   = true 
    - speed                 = 3  
-8. Make sure your ground have a collider on it. (Otherwise you will fall through it)
-9. Start the scene and have fun! 
-10. (See also the picture below!)
+# Make sure your ground have a collider on it. (Otherwise you will fall through it)
+# Start the scene and have fun! 
+- (See also the picture below!)
 
 ![](https://github.com/JuppOtto/Autowalk-for-Google-VR-SDK-with-Unity/blob/master/config.png)
