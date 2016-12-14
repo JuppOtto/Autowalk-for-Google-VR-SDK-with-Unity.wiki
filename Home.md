@@ -20,8 +20,8 @@ How to get started with this script?:
 1. Configure the Script in the insector for example: 
    - walk when triggered   = true 
    - speed                 = 3  
-# Make sure your ground have a collider on it. (Otherwise you will fall through it)
-# Start the scene and have fun! 
-- (See also the picture below!)
+1. Make sure your ground have a collider on it. (Otherwise you will fall through it)
+1. Start the scene and have fun! 
+1. (See also the picture below!)
 
 ![](https://github.com/JuppOtto/Autowalk-for-Google-VR-SDK-with-Unity/blob/master/config.png)
