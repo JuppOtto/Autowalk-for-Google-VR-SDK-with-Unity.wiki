@@ -22,6 +22,6 @@ How to get started with this script?:
    - speed                 = 3  
 1. Make sure your ground have a collider on it. (Otherwise you will fall through it)
 1. Start the scene and have fun! 
-1. (See also the picture below!)
+1. (See also the picture below and check out the demo project: http://bit.ly/2igHAK4)
 
 ![](https://github.com/JuppOtto/Autowalk-for-Google-VR-SDK-with-Unity/blob/master/config.png)
